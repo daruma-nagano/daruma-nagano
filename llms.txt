@@ -1,0 +1,38 @@
+# だるま買取 長野店 / Daruma Kaitori Nagano
+
+> 長野県松本市のトレーディングカード店（買取・販売）。ポケモンカード・ワンピースカードの未開封BOX買取を中心に、PSA鑑定品・シングルカード・遊戯王も店頭で査定します。松本駅お城口（東口）から徒歩約7分。
+> A trading card shop in Matsumoto, Nagano, Japan, buying and selling Japanese Pokémon Cards, One Piece Card Game sealed boxes, PSA graded cards, single cards and Yu-Gi-Oh! cards. About a 7-minute walk from Matsumoto Station (Oshiro / East Exit).
+
+## 店舗情報 / Shop information
+
+- 店舗名 / Shop: だるま買取 長野店 (Daruma Kaitori Nagano)
+- 所在地 / Address: 〒390-0034 長野県松本市深志二丁目3-30 俊栄ビル1F / 1F, Shunei Bldg., 2-3-30 Fukashi, Matsumoto, Nagano 390-0034, Japan
+- 電話 / Phone: 080-8372-3790
+- 営業時間 / Hours: 平日 13:00〜19:00、土日祝 12:00〜19:00 / Weekdays 13:00–19:00, Sat, Sun & holidays 12:00–19:00
+- 定休日 / Closed: 火曜・水曜 / Tuesdays and Wednesdays, including public holidays
+- 事業者 / Operator: Nexus Trading合同会社 (Nexus Trading LLC)
+- 古物商許可 / Secondhand dealer license: 長野県公安委員会 第481322500084号
+
+## 日本語のページ
+
+- [ホーム](https://daruma-nagano.github.io/daruma-nagano/ja/): 店舗の概要・アクセス・営業時間
+- [買取の総合案内](https://daruma-nagano.github.io/daruma-nagano/ja/purchase/): 無料査定、対応エリア、よくある質問
+- [未開封BOX買取](https://daruma-nagano.github.io/daruma-nagano/ja/purchase/box/): ポケモンカード・ワンピースカードの未開封BOX
+- [PSA・鑑定品買取](https://daruma-nagano.github.io/daruma-nagano/ja/purchase/psa/): PSA・BGS・ARS・CGC
+- [シングルカード買取](https://daruma-nagano.github.io/daruma-nagano/ja/purchase/single/): ポケカ・ワンピース・遊戯王
+- [買取実績](https://daruma-nagano.github.io/daruma-nagano/ja/results/)
+- [会社概要](https://daruma-nagano.github.io/daruma-nagano/ja/company/): 事業者情報・古物商許可・店舗情報
+
+## English pages
+
+- [Home](https://daruma-nagano.github.io/daruma-nagano/en/): shop overview, visitor support (English assistance, tax-free shopping, electronic payments), FAQ
+- [Shop](https://daruma-nagano.github.io/daruma-nagano/en/shop/): what you can find in store
+- [Access](https://daruma-nagano.github.io/daruma-nagano/en/access/): directions from Matsumoto Station
+- [Buyback prices](https://daruma-nagano.github.io/daruma-nagano/en/price-list/): buyback price list for sealed boxes, updated regularly. Final prices may vary depending on condition, market prices, quantity and store policy.
+- [Company](https://daruma-nagano.github.io/daruma-nagano/en/company/)
+
+## SNS
+
+- X: https://x.com/kaitorinagano
+- Instagram: https://www.instagram.com/darumakaitori.nagano
+- Threads: https://www.threads.com/@darumakaitori.nagano

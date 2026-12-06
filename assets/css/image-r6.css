@@ -1,0 +1,7 @@
+.r6-buyback-photo img { display:block; width:100%; max-width:100%; height:auto; object-fit:contain; }
+.r6-team-layout { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(240px,.8fr); gap:3rem; align-items:center; }
+.r6-team-copy { min-width:0; }
+.r6-team-photo { width:100%; max-width:360px; margin:0 auto; }
+.r6-team-photo img { display:block; width:100%; max-width:100%; height:auto; object-fit:contain; }
+.r6-team-photo figcaption { margin-top:.75rem; color:var(--r3-muted); font-size:.875rem; line-height:1.7; }
+@media(max-width:700px) { .r6-team-layout { grid-template-columns:minmax(0,1fr); gap:1.5rem; } }

@@ -82,7 +82,7 @@
     list.classList.toggle('is-table', view==='table');
     list.innerHTML = groups.map(g=>`
       <article class="pl-card">
-        <div class="pl-img-wrap">${g.image ? `<img class="pl-img" src="${safe(g.image)}" alt="${safe(g.item)}">` : `<span class="pl-img-placeholder">DARUMA</span>`}</div>
+        <div class="pl-img-wrap">${g.image ? `<img class="pl-img" src="${safe(g.image)}" alt="${safe(g.item)}" loading="lazy" decoding="async">` : `<span class="pl-img-placeholder">DARUMA</span>`}</div>
         <div class="pl-body">
           <div class="pl-card-top"><h3 class="pl-item">${safe(g.item)}</h3><span class="pl-category">${safe(g.category)}${releaseLabel(g.releaseDate) ? ` · ${safe(releaseLabel(g.releaseDate))}` : ''}</span></div>
           <div class="pl-variants">${g.variants.map(renderVariant).join('')}</div>

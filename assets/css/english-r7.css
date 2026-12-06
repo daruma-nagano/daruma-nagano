@@ -1,0 +1,9 @@
+body.r7-revision .btn.primary:not(:disabled) { background:var(--r3-accent)!important; color:var(--r3-on-accent)!important; border-color:var(--r3-accent)!important; }
+body.r7-revision .r7-availability { font-size:1rem; color:var(--r3-muted); }
+body.r7-revision .r7-support p { max-width:70ch; }
+body.r7-revision .hero.compact>.container { padding-top:0; padding-bottom:0; }
+body.r7-revision .hero.compact { display:block!important; }
+body.r7-revision .r3-direct-nav .r3-direct-link { display:inline-flex; min-height:44px; align-items:center; }
+body.r7-revision .r3-more-menu nav a { min-height:44px; display:flex; align-items:center; }
+body.r7-revision .r7-support h3 { margin:1.25rem 0 .5rem; }
+@media(max-width:700px) { body.r7-revision .r3-direct-nav { gap:18px; } body.r7-revision .r3-direct-nav a { font-size:14px; } body.r7-revision .hero .lead { overflow-wrap:break-word; } }
