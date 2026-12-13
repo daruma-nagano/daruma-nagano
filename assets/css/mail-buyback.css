@@ -7,3 +7,9 @@
 @media(max-width:800px){.mb-page .site-footer{padding-bottom:160px}}
 
 .mb-send-error{margin:12px 0 0;color:#6c1d13;font-weight:700}.mb-result .mb-check-button{margin-top:12px}
+
+.mb-product{display:flex;align-items:center;gap:12px}.mb-product-copy{min-width:0}
+.mb-thumb{width:64px;height:80px;flex:0 0 64px;object-fit:contain;background:#fff;border:1px solid #e9ded2;border-radius:6px}
+.mb-thumb-none{display:flex;align-items:center;justify-content:center;text-align:center;font-size:11px;line-height:1.4;color:#8a7466;background:#f6efe6}
+@media(max-width:550px){.mb-product{gap:10px}.mb-thumb{width:48px;height:60px;flex-basis:48px}.mb-thumb-none{font-size:10px}}
+@media(max-width:550px){.mb-table{min-width:0;font-size:15px}.mb-table th,.mb-table td{padding:10px 8px}.mb-table .mb-qty{width:56px}}
