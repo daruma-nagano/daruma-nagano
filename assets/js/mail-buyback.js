@@ -20,7 +20,7 @@
     if(["EMAIL","SMS"].indexOf(values.message_channel)<0)add("message_channel","連絡方法を選択してください。");
     if(!values.agree_age)add("agree_age","18歳以上で、ご本人からのお申し込みであることの確認が必要です。");
     if(!values.agree_terms)add("agree_terms","郵送買取利用規約と買取条件への同意が必要です。");
-    if(!values.agree_deadline)add("agree_deadline","発送の期限と減額についての同意が必要です。");
+    if(!values.agree_deadline)add("agree_deadline","単価の決まり方と減額についての同意が必要です。");
     if(!values.agree_privacy)add("agree_privacy","個人情報の取り扱いへの同意が必要です。");
     if(trim(values.note).length>1000)add("note","備考は1,000文字以内で入力してください。");
     return issues;
