@@ -9,7 +9,7 @@
     "addressJa": "長野県松本市深志二丁目3-30 俊栄ビル1F",
     "addressEn": "Shunei Bldg 1F, 2-3-30 Fukashi, Matsumoto, Nagano 390-0034",
     "hoursJa": "平日 13:00〜19:00 / 土日祝 12:00〜19:00",
-    "hoursEn": "Weekdays 13:00–19:00 / Sat, Sun & holidays 12:00–19:00",
+    "hoursEn": "Mon, Tue & Fri 13:00–19:00 / Sat, Sun & holidays 12:00–19:00",
     "weekdayOpenHour": 13,
     "weekendHolidayOpenHour": 12,
     "closeHour": 19,
