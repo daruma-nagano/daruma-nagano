@@ -8,7 +8,7 @@ window.darumaMailBuybackPrices = {
    "name": "30th CELEBRATION",
    "code": "M6a",
    "price": 17000,
-   "recoreId": null
+   "recoreId": 24982
   },
   {
    "id": "pokemon-アビスアイ",
@@ -17,7 +17,7 @@ window.darumaMailBuybackPrices = {
    "name": "アビスアイ",
    "code": "M5",
    "price": 7000,
-   "recoreId": null
+   "recoreId": 354
   },
   {
    "id": "pokemon-ムニキスゼロ",
@@ -26,7 +26,7 @@ window.darumaMailBuybackPrices = {
    "name": "ムニキスゼロ",
    "code": "M3",
    "price": 7000,
-   "recoreId": null
+   "recoreId": 336
   },
   {
    "id": "pokemon-ニンジャスピナー",
@@ -35,7 +35,7 @@ window.darumaMailBuybackPrices = {
    "name": "ニンジャスピナー",
    "code": "M4",
    "price": 6500,
-   "recoreId": null
+   "recoreId": 330
   },
   {
    "id": "pokemon-ストームエメラルダ",
@@ -44,7 +44,7 @@ window.darumaMailBuybackPrices = {
    "name": "ストームエメラルダ",
    "code": "",
    "price": 6200,
-   "recoreId": null
+   "recoreId": 20791
   },
   {
    "id": "pokemon-ハドウシーカー",
@@ -53,7 +53,7 @@ window.darumaMailBuybackPrices = {
    "name": "ハドウシーカー",
    "code": "M7",
    "price": 6200,
-   "recoreId": null
+   "recoreId": 27755
   },
   {
    "id": "onepiece-EB-04EGGHEADCRISIS",
@@ -62,7 +62,7 @@ window.darumaMailBuybackPrices = {
    "name": "EB-04 EGGHEAD CRISIS",
    "code": "EB-04",
    "price": 11500,
-   "recoreId": null
+   "recoreId": 416
   },
   {
    "id": "onepiece-EB-05HeroinesEditionvol.2",
@@ -71,7 +71,7 @@ window.darumaMailBuybackPrices = {
    "name": "EB-05 Heroines Edition vol.2",
    "code": "EB-05",
    "price": 7500,
-   "recoreId": null
+   "recoreId": 26863
   },
   {
    "id": "onepiece-OP-15神の島の冒険",
@@ -80,7 +80,7 @@ window.darumaMailBuybackPrices = {
    "name": "OP-15 神の島の冒険",
    "code": "OP-15",
    "price": 7500,
-   "recoreId": null
+   "recoreId": 412
   },
   {
    "id": "onepiece-OP-17世界最強の戦士",
@@ -89,7 +89,7 @@ window.darumaMailBuybackPrices = {
    "name": "OP-17 世界最強の戦士",
    "code": "OP-17",
    "price": 7000,
-   "recoreId": null
+   "recoreId": 23530
   },
   {
    "id": "onepiece-OP-16決戦の刻",
@@ -98,7 +98,7 @@ window.darumaMailBuybackPrices = {
    "name": "OP-16 決戦の刻",
    "code": "OP-16",
    "price": 6500,
-   "recoreId": null
+   "recoreId": 298
   },
   {
    "id": "onepiece-OP-18神の支配",
@@ -107,7 +107,7 @@ window.darumaMailBuybackPrices = {
    "name": "OP-18 神の支配",
    "code": "OP-18",
    "price": 5800,
-   "recoreId": null
+   "recoreId": 27464
   }
  ]
 };
