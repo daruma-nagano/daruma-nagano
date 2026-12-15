@@ -1,0 +1,25 @@
+.cp-bar{background:#d71920;color:#fff7eb;font-size:15px;line-height:1.5}
+.cp-bar .container{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;padding-top:10px;padding-bottom:10px}
+.cp-bar b{background:#f4bf45;color:#100b0a;border-radius:999px;padding:2px 12px;font-size:13px;letter-spacing:.05em}
+.cp-bar span{font-weight:700}
+.cp-bar a{color:#fff7eb;font-weight:700;margin-left:auto;text-decoration:underline}
+.cp-card{margin-top:22px;border:2px solid #d71920;border-radius:14px;background:#fffdf9;padding:16px 20px;max-width:720px;color:#211814}
+.cp-card h2{font-size:18px;margin:0 0 8px;color:#d71920}
+.cp-card ul{margin:0;padding-left:1.2em;font-size:15px;line-height:1.8}
+.cp-card .cp-strong{margin:8px 0 0;font-weight:800;color:#b1121a}
+.cp-card small{display:block;color:#6b5547;margin-top:6px;font-size:13px;line-height:1.7}
+.cp-tag{display:inline-block;white-space:nowrap;background:#d71920;color:#fff;font-size:12px;font-weight:700;border-radius:4px;padding:1px 7px;margin:0 0 4px}
+.cp-up{display:block;font-size:12px;font-weight:700;color:#d71920;white-space:nowrap}
+.mb-page .cp-hint{max-width:none;margin:10px 0 0;padding:10px 14px;background:#fff1d6;border-left:4px solid #f4bf45;border-radius:6px;font-weight:700;font-size:15px}
+.cp-lines{list-style:none;margin:10px 0 0;padding:0}
+.cp-lines li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:9px 0;border-bottom:1px dashed #d4bd9e;color:#b1121a;font-weight:700;font-size:15px}
+.cp-lines li small{display:block;font-weight:400;color:#6b5547;font-size:13px}
+.cp-rel{position:relative}
+.cp-btn-badge{position:absolute;top:-12px;right:-8px;background:#f4bf45;color:#100b0a;font-size:12px;font-weight:800;border-radius:999px;padding:2px 9px;box-shadow:0 2px 6px rgba(0,0,0,.25);line-height:1.5}
+@media(max-width:550px){.cp-bar{font-size:14px}.cp-bar a{margin-left:0}.cp-card{padding:14px 16px}.cp-tag{font-size:11px;padding:1px 5px}.cp-up{font-size:11px}}
+.cp-period{display:block;font-size:13px;font-weight:700;color:#7a1f14;margin-top:2px}
+.cp-note-h{margin:10px 0 2px;font-weight:700;font-size:14px}
+.cp-notes{margin:0;padding-left:1.4em;font-size:13.5px;line-height:1.7;color:#3a2a22}
+.cp-fees{margin-top:10px;font-size:13.5px}.cp-fees summary{cursor:pointer;font-weight:700;color:#7a1f14}
+.cp-fees table{border-collapse:collapse;margin-top:6px;width:100%;max-width:460px}.cp-fees th,.cp-fees td{border:1px solid #e3d3c4;padding:3px 8px;text-align:right;font-weight:400}.cp-fees th:first-child,.cp-fees thead th{text-align:left;font-weight:700;background:#f6ece2}
+.cp-lines .cp-sum{border-top:1px solid #d71920}
