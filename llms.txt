@@ -1,14 +1,14 @@
 # だるま買取 長野店 / Daruma Kaitori Nagano
 
 > 長野県松本市のトレーディングカード店（買取・販売）。ポケモンカード・ワンピースカードの未開封BOX買取を中心に、PSA鑑定品・シングルカード・遊戯王も店頭で査定します。松本駅お城口（東口）から徒歩約7分。
-> A trading card shop in Matsumoto, Nagano, Japan, buying and selling Japanese Pokémon Cards, One Piece Card Game sealed boxes, PSA graded cards, single cards and Yu-Gi-Oh! cards. About a 7-minute walk from Matsumoto Station (Oshiro / East Exit).
+> A trading card shop in Matsumoto, Nagano, Japan, buying and selling Japanese Pokémon Cards, One Piece Card Game sealed boxes, PSA-graded cards, single cards and Yu-Gi-Oh! cards. About a 7-minute walk from Matsumoto Station (Oshiro / East Exit).
 
 ## 店舗情報 / Shop information
 
 - 店舗名 / Shop: だるま買取 長野店 (Daruma Kaitori Nagano)
 - 所在地 / Address: 〒390-0034 長野県松本市深志二丁目3-30 俊栄ビル1F / 1F, Shunei Bldg., 2-3-30 Fukashi, Matsumoto, Nagano 390-0034, Japan
 - 電話 / Phone: 080-8372-3790
-- 営業時間 / Hours: 平日 13:00〜19:00、土日祝 12:00〜19:00 / Weekdays 13:00–19:00, Sat, Sun & holidays 12:00–19:00
+- 営業時間 / Hours: 平日 13:00〜19:00、土日祝 12:00〜19:00 / Mon, Tue & Fri 13:00–19:00, Sat, Sun & holidays 12:00–19:00
 - 定休日 / Closed: 水曜・木曜 / Wednesdays and Thursdays, including public holidays
 - 事業者 / Operator: Nexus Trading合同会社 (Nexus Trading LLC)
 - 古物商許可 / Secondhand dealer license: 長野県公安委員会 第481322500084号
@@ -25,7 +25,7 @@
 
 ## English pages
 
-- [Home](https://daruma-nagano.github.io/daruma-nagano/en/): shop overview, visitor support (English assistance, tax-free shopping, electronic payments), FAQ
+- [Home](https://daruma-nagano.github.io/daruma-nagano/en/): shop overview, visitor support (English assistance, tax-free (tax refund) shopping, electronic payments), FAQ
 - [Shop](https://daruma-nagano.github.io/daruma-nagano/en/shop/): what you can find in store
 - [Access](https://daruma-nagano.github.io/daruma-nagano/en/access/): directions from Matsumoto Station
 - [Buyback prices](https://daruma-nagano.github.io/daruma-nagano/en/price-list/): buyback price list for sealed boxes, updated regularly. Final prices may vary depending on condition, market prices, quantity and store policy.
