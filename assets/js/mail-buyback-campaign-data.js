@@ -6,10 +6,10 @@ window.darumaMailBuybackCampaignData = {
  "up": {
   "enabled": true,
   "minBoxes": 5,
-  "perBox": 200
+  "perBox": 100
  },
  "ship": {
-  "enabled": true,
+  "enabled": false,
   "minBoxes": 5,
   "maxSize": 100
  },
