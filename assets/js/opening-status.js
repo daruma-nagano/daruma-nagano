@@ -1,5 +1,5 @@
 /* Holiday dates: Cabinet Office CSV, verified 2026-11-24; coverage 2026/2027 only.
-   Regular Tuesday/Wednesday closure takes priority over national holidays.
+   Regular Wednesday/Thursday closure takes priority over national holidays.
    No real-time holiday API, storage, or knowledge of temporary closures. */
 (() => {
   "use strict";
@@ -14,22 +14,22 @@
     return { year: Number(parts.year), date: `${parts.year}-${parts.month}-${parts.day}`, weekday: parts.weekday, hour: Number(parts.hour), minute: Number(parts.minute) };
   };
   const scheduleFor = (now) => {
-    if (now.weekday === "Tue" || now.weekday === "Wed") return { closedDay: true };
+    if (now.weekday === "Wed" || now.weekday === "Thu") return { closedDay: true };
     if (now.weekday === "Sat" || now.weekday === "Sun") return { open: 12, close: 19 };
     if (!supportedYears.has(now.year)) return { unknown: true };
     return { open: holidayDates.has(now.date) ? 12 : 13, close: 19 };
   };
   const unknownMessage = (en) => en
-    ? { className: "unknown", text: "Please contact the shop to confirm today's hours. Regular holidays: Tuesdays and Wednesdays." }
-    : { className: "unknown", text: "本日の営業時間は店舗へご確認ください。定休日：火曜・水曜" };
+    ? { className: "unknown", text: "Please contact the shop to confirm today's hours. Regular holidays: Wednesdays and Thursdays." }
+    : { className: "unknown", text: "本日の営業時間は店舗へご確認ください。定休日：水曜・木曜" };
   const buildMessage = () => {
     const en = isEnglish();
     let now;
     try { now = nowInJapan(); } catch (_) { return unknownMessage(en); }
     const schedule = scheduleFor(now);
     if (schedule.closedDay) return en
-      ? { className: "closed", text: "Closed today. Regular holidays: Tuesdays and Wednesdays." }
-      : { className: "closed", text: "本日は定休日です。定休日：火曜・水曜" };
+      ? { className: "closed", text: "Closed today. Regular holidays: Wednesdays and Thursdays." }
+      : { className: "closed", text: "本日は定休日です。定休日：水曜・木曜" };
     if (schedule.unknown) return unknownMessage(en);
     const minutes = now.hour * 60 + now.minute;
     const open = minutes >= schedule.open * 60 && minutes < schedule.close * 60;
