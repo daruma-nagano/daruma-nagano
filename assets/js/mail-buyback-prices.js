@@ -1,5 +1,5 @@
 window.darumaMailBuybackPrices = {
- "updatedAt": "2026-12-15",
+ "updatedAt": "2026-12-16",
  "items": [
   {
    "id": "pokemon-30thCELEBRATION",
@@ -20,15 +20,6 @@ window.darumaMailBuybackPrices = {
    "recoreId": 354
   },
   {
-   "id": "pokemon-ムニキスゼロ",
-   "category": "pokemon",
-   "categoryLabel": "ポケモンカード",
-   "name": "ムニキスゼロ",
-   "code": "M3",
-   "price": 7000,
-   "recoreId": 336
-  },
-  {
    "id": "pokemon-ニンジャスピナー",
    "category": "pokemon",
    "categoryLabel": "ポケモンカード",
@@ -36,6 +27,15 @@ window.darumaMailBuybackPrices = {
    "code": "M4",
    "price": 6500,
    "recoreId": 330
+  },
+  {
+   "id": "pokemon-ムニキスゼロ",
+   "category": "pokemon",
+   "categoryLabel": "ポケモンカード",
+   "name": "ムニキスゼロ",
+   "code": "M3",
+   "price": 6500,
+   "recoreId": 336
   },
   {
    "id": "pokemon-ストームエメラルダ",
@@ -88,7 +88,7 @@ window.darumaMailBuybackPrices = {
    "categoryLabel": "ワンピースカード",
    "name": "OP-17 世界最強の戦士",
    "code": "OP-17",
-   "price": 7000,
+   "price": 7500,
    "recoreId": 23530
   },
   {
