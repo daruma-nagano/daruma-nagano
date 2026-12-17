@@ -1,5 +1,5 @@
 window.darumaMailBuybackPrices = {
- "updatedAt": "2026-12-16",
+ "updatedAt": "2026-12-17",
  "items": [
   {
    "id": "pokemon-30thCELEBRATION",
@@ -65,12 +65,21 @@ window.darumaMailBuybackPrices = {
    "recoreId": 416
   },
   {
+   "id": "onepiece-OP-17世界最強の戦士",
+   "category": "onepiece",
+   "categoryLabel": "ワンピースカード",
+   "name": "OP-17 世界最強の戦士",
+   "code": "OP-17",
+   "price": 7500,
+   "recoreId": 23530
+  },
+  {
    "id": "onepiece-EB-05HeroinesEditionvol.2",
    "category": "onepiece",
    "categoryLabel": "ワンピースカード",
    "name": "EB-05 Heroines Edition vol.2",
    "code": "EB-05",
-   "price": 7500,
+   "price": 7000,
    "recoreId": 26863
   },
   {
@@ -79,17 +88,8 @@ window.darumaMailBuybackPrices = {
    "categoryLabel": "ワンピースカード",
    "name": "OP-15 神の島の冒険",
    "code": "OP-15",
-   "price": 7500,
+   "price": 7000,
    "recoreId": 412
-  },
-  {
-   "id": "onepiece-OP-17世界最強の戦士",
-   "category": "onepiece",
-   "categoryLabel": "ワンピースカード",
-   "name": "OP-17 世界最強の戦士",
-   "code": "OP-17",
-   "price": 7500,
-   "recoreId": 23530
   },
   {
    "id": "onepiece-OP-16決戦の刻",
