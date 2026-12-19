@@ -1,5 +1,5 @@
 window.darumaMailBuybackPrices = {
- "updatedAt": "2026-12-18",
+ "updatedAt": "2026-12-19",
  "items": [
   {
    "id": "pokemon-30thCELEBRATION",
@@ -97,7 +97,7 @@ window.darumaMailBuybackPrices = {
    "categoryLabel": "ワンピースカード",
    "name": "OP-16 決戦の刻",
    "code": "OP-16",
-   "price": 6500,
+   "price": 7000,
    "recoreId": 298
   },
   {
