@@ -218,6 +218,9 @@ MANUAL_ALIASES = {
     '拡張パック「キミを待つ島々」(SM2K)': 'Islands Await You',
     'Storm Emeralda': 'Storm Emeralda',
     '拡張パック「ストームエメラルダ」': 'Storm Emeralda',
+    # 2026-12-20 追加：日本語名の行が別商品として残っていたため英語名へまとめる
+    'Aura Seeker': 'Aura Seeker',
+    '拡張パック「ハドウシーカー」': 'Aura Seeker',
 }
 
 
