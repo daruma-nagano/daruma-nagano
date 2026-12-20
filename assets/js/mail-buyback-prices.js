@@ -1,5 +1,5 @@
 window.darumaMailBuybackPrices = {
- "updatedAt": "2026-12-19",
+ "updatedAt": "2026-12-20",
  "items": [
   {
    "id": "pokemon-30thCELEBRATION",
@@ -65,6 +65,15 @@ window.darumaMailBuybackPrices = {
    "recoreId": 416
   },
   {
+   "id": "onepiece-EB-05HeroinesEditionvol.2",
+   "category": "onepiece",
+   "categoryLabel": "ワンピースカード",
+   "name": "EB-05 Heroines Edition vol.2",
+   "code": "EB-05",
+   "price": 7500,
+   "recoreId": 26863
+  },
+  {
    "id": "onepiece-OP-15神の島の冒険",
    "category": "onepiece",
    "categoryLabel": "ワンピースカード",
@@ -81,15 +90,6 @@ window.darumaMailBuybackPrices = {
    "code": "OP-17",
    "price": 7500,
    "recoreId": 23530
-  },
-  {
-   "id": "onepiece-EB-05HeroinesEditionvol.2",
-   "category": "onepiece",
-   "categoryLabel": "ワンピースカード",
-   "name": "EB-05 Heroines Edition vol.2",
-   "code": "EB-05",
-   "price": 7000,
-   "recoreId": 26863
   },
   {
    "id": "onepiece-OP-16決戦の刻",
