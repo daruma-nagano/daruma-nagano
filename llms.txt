@@ -28,7 +28,7 @@
 - [Home](https://daruma-nagano.github.io/daruma-nagano/en/): shop overview, visitor support (English assistance, tax-free (tax refund) shopping, electronic payments), FAQ
 - [Shop](https://daruma-nagano.github.io/daruma-nagano/en/shop/): what you can find in store
 - [Access](https://daruma-nagano.github.io/daruma-nagano/en/access/): directions from Matsumoto Station
-- [Buyback prices](https://daruma-nagano.github.io/daruma-nagano/en/price-list/): buyback price list for sealed boxes, updated regularly. Final prices may vary depending on condition, market prices, quantity and store policy.
+- [Price List](https://daruma-nagano.github.io/miestcgshopjapan/price-list/): price list for sealed boxes on the Nexus Trading site, updated daily. Final prices may vary depending on condition, market prices, quantity and store policy.
 - [Company](https://daruma-nagano.github.io/daruma-nagano/en/company/)
 
 ## SNS
