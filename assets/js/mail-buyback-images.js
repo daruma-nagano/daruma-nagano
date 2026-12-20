@@ -62,5 +62,9 @@ window.darumaMailBuybackImages = {
  "onepiece-OP-04謀略の王国": "onepiece-3257.webp",
  "onepiece-OP-03強大な敵": "onepiece-3256.webp",
  "onepiece-OP-02頂上決戦": "onepiece-3255.webp",
- "onepiece-OP-01ロマンスドーン": "onepiece-3254.webp"
+ "onepiece-OP-01ロマンスドーン": "onepiece-3254.webp",
+ "pokemon-ハドウシーカー": "pokemon-m7.webp",
+ "onepiece-EB-05HeroinesEditionvol.2": "onepiece-eb05.webp",
+ "onepiece-OP-17世界最強の戦士": "onepiece-op17.webp",
+ "onepiece-OP-18神の支配": "onepiece-op18.webp"
 };
