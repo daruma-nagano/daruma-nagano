@@ -1,6 +1,93 @@
 window.DARUMA_PRICE_GROUPS = [
   {
     "category": "Pokémon",
+    "item": "Aura Seeker",
+    "image": "",
+    "variants": [
+      {
+        "type": "CASE",
+        "condition": "✨ Shrink",
+        "stock": "ask",
+        "price": "ask",
+        "updateDate": ""
+      },
+      {
+        "type": "BOX",
+        "condition": "✨ Shrink",
+        "stock": 882,
+        "price": 6300,
+        "updateDate": "2026-12-19"
+      },
+      {
+        "type": "BOX",
+        "condition": "👍 No Shrink",
+        "stock": 68,
+        "price": 6100,
+        "updateDate": "2026-12-19"
+      }
+    ],
+    "releaseDate": "2026-11-27"
+  },
+  {
+    "category": "One Piece",
+    "item": "OP-18",
+    "image": "",
+    "variants": [
+      {
+        "type": "CASE",
+        "condition": "✨ Shrink",
+        "stock": "ask",
+        "price": "ask",
+        "updateDate": ""
+      },
+      {
+        "type": "BOX",
+        "condition": "✨ Shrink",
+        "stock": 32,
+        "price": 6300,
+        "updateDate": "2026-12-19"
+      },
+      {
+        "type": "BOX",
+        "condition": "👍 No Shrink",
+        "stock": 11,
+        "price": 6200,
+        "updateDate": "2026-12-19"
+      }
+    ],
+    "releaseDate": "2026-11-21"
+  },
+  {
+    "category": "One Piece",
+    "item": "EB-05",
+    "image": "",
+    "variants": [
+      {
+        "type": "CASE",
+        "condition": "✨ Shrink",
+        "stock": "ask",
+        "price": "ask",
+        "updateDate": ""
+      },
+      {
+        "type": "BOX",
+        "condition": "✨ Shrink",
+        "stock": 13,
+        "price": 8900,
+        "updateDate": "2026-12-19"
+      },
+      {
+        "type": "BOX",
+        "condition": "👍 No Shrink",
+        "stock": 14,
+        "price": 8700,
+        "updateDate": "2026-12-19"
+      }
+    ],
+    "releaseDate": "2026-10-31"
+  },
+  {
+    "category": "Pokémon",
     "item": "30th Celebration",
     "image": "",
     "variants": [
@@ -3503,90 +3590,6 @@ window.DARUMA_PRICE_GROUPS = [
   },
   {
     "category": "One Piece",
-    "item": "OP-18",
-    "image": "",
-    "variants": [
-      {
-        "type": "CASE",
-        "condition": "✨ Shrink",
-        "stock": "ask",
-        "price": "ask",
-        "updateDate": ""
-      },
-      {
-        "type": "BOX",
-        "condition": "✨ Shrink",
-        "stock": 32,
-        "price": 6300,
-        "updateDate": "2026-12-19"
-      },
-      {
-        "type": "BOX",
-        "condition": "👍 No Shrink",
-        "stock": 11,
-        "price": 6200,
-        "updateDate": "2026-12-19"
-      }
-    ]
-  },
-  {
-    "category": "Pokémon",
-    "item": "Aura Seeker",
-    "image": "",
-    "variants": [
-      {
-        "type": "CASE",
-        "condition": "✨ Shrink",
-        "stock": "ask",
-        "price": "ask",
-        "updateDate": ""
-      },
-      {
-        "type": "BOX",
-        "condition": "✨ Shrink",
-        "stock": 882,
-        "price": 6300,
-        "updateDate": "2026-12-19"
-      },
-      {
-        "type": "BOX",
-        "condition": "👍 No Shrink",
-        "stock": 68,
-        "price": 6100,
-        "updateDate": "2026-12-19"
-      }
-    ]
-  },
-  {
-    "category": "One Piece",
-    "item": "EB-05",
-    "image": "",
-    "variants": [
-      {
-        "type": "CASE",
-        "condition": "✨ Shrink",
-        "stock": "ask",
-        "price": "ask",
-        "updateDate": ""
-      },
-      {
-        "type": "BOX",
-        "condition": "✨ Shrink",
-        "stock": 13,
-        "price": 8900,
-        "updateDate": "2026-12-19"
-      },
-      {
-        "type": "BOX",
-        "condition": "👍 No Shrink",
-        "stock": 14,
-        "price": 8700,
-        "updateDate": "2026-12-19"
-      }
-    ]
-  },
-  {
-    "category": "One Piece",
     "item": "プレミアムカードコレクション-ONE PIECE DAY26-",
     "image": "",
     "variants": [
@@ -3848,34 +3851,6 @@ window.DARUMA_PRICE_GROUPS = [
         "stock": "ask",
         "price": "ask",
         "updateDate": "2026-10-09"
-      }
-    ]
-  },
-  {
-    "category": "Pokémon",
-    "item": "拡張パック「ハドウシーカー」",
-    "image": "",
-    "variants": [
-      {
-        "type": "CASE",
-        "condition": "✨ Shrink",
-        "stock": "ask",
-        "price": "ask",
-        "updateDate": ""
-      },
-      {
-        "type": "BOX",
-        "condition": "✨ Shrink",
-        "stock": "ask",
-        "price": "ask",
-        "updateDate": ""
-      },
-      {
-        "type": "BOX",
-        "condition": "👍 No Shrink",
-        "stock": "ask",
-        "price": "ask",
-        "updateDate": "2026-11-27"
       }
     ]
   },
