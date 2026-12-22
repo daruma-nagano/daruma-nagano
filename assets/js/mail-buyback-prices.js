@@ -1,5 +1,5 @@
 window.darumaMailBuybackPrices = {
- "updatedAt": "2026-12-21",
+ "updatedAt": "2026-12-22",
  "items": [
   {
    "id": "pokemon-30thCELEBRATION",
@@ -11,15 +11,6 @@ window.darumaMailBuybackPrices = {
    "recoreId": 24982
   },
   {
-   "id": "pokemon-ニンジャスピナー",
-   "category": "pokemon",
-   "categoryLabel": "ポケモンカード",
-   "name": "ニンジャスピナー",
-   "code": "M4",
-   "price": 7000,
-   "recoreId": 330
-  },
-  {
    "id": "pokemon-アビスアイ",
    "category": "pokemon",
    "categoryLabel": "ポケモンカード",
@@ -29,13 +20,13 @@ window.darumaMailBuybackPrices = {
    "recoreId": 354
   },
   {
-   "id": "pokemon-ムニキスゼロ",
+   "id": "pokemon-ニンジャスピナー",
    "category": "pokemon",
    "categoryLabel": "ポケモンカード",
-   "name": "ムニキスゼロ",
-   "code": "M3",
+   "name": "ニンジャスピナー",
+   "code": "M4",
    "price": 6500,
-   "recoreId": 336
+   "recoreId": 330
   },
   {
    "id": "pokemon-ストームエメラルダ",
@@ -56,6 +47,15 @@ window.darumaMailBuybackPrices = {
    "recoreId": 27755
   },
   {
+   "id": "pokemon-ムニキスゼロ",
+   "category": "pokemon",
+   "categoryLabel": "ポケモンカード",
+   "name": "ムニキスゼロ",
+   "code": "M3",
+   "price": 6000,
+   "recoreId": 336
+  },
+  {
    "id": "onepiece-EB-04EGGHEADCRISIS",
    "category": "onepiece",
    "categoryLabel": "ワンピースカード",
@@ -70,7 +70,7 @@ window.darumaMailBuybackPrices = {
    "categoryLabel": "ワンピースカード",
    "name": "EB-05 Heroines Edition vol.2",
    "code": "EB-05",
-   "price": 7500,
+   "price": 7000,
    "recoreId": 26863
   },
   {
@@ -79,17 +79,8 @@ window.darumaMailBuybackPrices = {
    "categoryLabel": "ワンピースカード",
    "name": "OP-15 神の島の冒険",
    "code": "OP-15",
-   "price": 7000,
+   "price": 6500,
    "recoreId": 412
-  },
-  {
-   "id": "onepiece-OP-17世界最強の戦士",
-   "category": "onepiece",
-   "categoryLabel": "ワンピースカード",
-   "name": "OP-17 世界最強の戦士",
-   "code": "OP-17",
-   "price": 7000,
-   "recoreId": 23530
   },
   {
    "id": "onepiece-OP-16決戦の刻",
@@ -99,6 +90,15 @@ window.darumaMailBuybackPrices = {
    "code": "OP-16",
    "price": 6500,
    "recoreId": 298
+  },
+  {
+   "id": "onepiece-OP-17世界最強の戦士",
+   "category": "onepiece",
+   "categoryLabel": "ワンピースカード",
+   "name": "OP-17 世界最強の戦士",
+   "code": "OP-17",
+   "price": 6000,
+   "recoreId": 23530
   },
   {
    "id": "onepiece-OP-18神の支配",
