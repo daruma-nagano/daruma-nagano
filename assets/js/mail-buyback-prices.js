@@ -1,5 +1,5 @@
 window.darumaMailBuybackPrices = {
- "updatedAt": "2026-12-22",
+ "updatedAt": "2026-12-23",
  "items": [
   {
    "id": "pokemon-30thCELEBRATION",
@@ -61,7 +61,7 @@ window.darumaMailBuybackPrices = {
    "categoryLabel": "ワンピースカード",
    "name": "EB-04 EGGHEAD CRISIS",
    "code": "EB-04",
-   "price": 11500,
+   "price": 11000,
    "recoreId": 416
   },
   {
