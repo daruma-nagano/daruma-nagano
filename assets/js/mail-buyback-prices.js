@@ -1,5 +1,5 @@
 window.darumaMailBuybackPrices = {
- "updatedAt": "2026-12-23",
+ "updatedAt": "2026-12-24",
  "items": [
   {
    "id": "pokemon-30thCELEBRATION",
@@ -11,15 +11,6 @@ window.darumaMailBuybackPrices = {
    "recoreId": 24982
   },
   {
-   "id": "pokemon-アビスアイ",
-   "category": "pokemon",
-   "categoryLabel": "ポケモンカード",
-   "name": "アビスアイ",
-   "code": "M5",
-   "price": 6500,
-   "recoreId": 354
-  },
-  {
    "id": "pokemon-ニンジャスピナー",
    "category": "pokemon",
    "categoryLabel": "ポケモンカード",
@@ -27,6 +18,15 @@ window.darumaMailBuybackPrices = {
    "code": "M4",
    "price": 6500,
    "recoreId": 330
+  },
+  {
+   "id": "pokemon-アビスアイ",
+   "category": "pokemon",
+   "categoryLabel": "ポケモンカード",
+   "name": "アビスアイ",
+   "code": "M5",
+   "price": 6200,
+   "recoreId": 354
   },
   {
    "id": "pokemon-ストームエメラルダ",
@@ -74,6 +74,15 @@ window.darumaMailBuybackPrices = {
    "recoreId": 26863
   },
   {
+   "id": "onepiece-OP-16決戦の刻",
+   "category": "onepiece",
+   "categoryLabel": "ワンピースカード",
+   "name": "OP-16 決戦の刻",
+   "code": "OP-16",
+   "price": 7000,
+   "recoreId": 298
+  },
+  {
    "id": "onepiece-OP-15神の島の冒険",
    "category": "onepiece",
    "categoryLabel": "ワンピースカード",
@@ -83,21 +92,12 @@ window.darumaMailBuybackPrices = {
    "recoreId": 412
   },
   {
-   "id": "onepiece-OP-16決戦の刻",
-   "category": "onepiece",
-   "categoryLabel": "ワンピースカード",
-   "name": "OP-16 決戦の刻",
-   "code": "OP-16",
-   "price": 6500,
-   "recoreId": 298
-  },
-  {
    "id": "onepiece-OP-17世界最強の戦士",
    "category": "onepiece",
    "categoryLabel": "ワンピースカード",
    "name": "OP-17 世界最強の戦士",
    "code": "OP-17",
-   "price": 6000,
+   "price": 6500,
    "recoreId": 23530
   },
   {
