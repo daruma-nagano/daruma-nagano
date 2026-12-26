@@ -1,5 +1,5 @@
 window.darumaMailBuybackPrices = {
- "updatedAt": "2026-12-25",
+ "updatedAt": "2026-12-26",
  "items": [
   {
    "id": "pokemon-30thCELEBRATION",
@@ -74,6 +74,15 @@ window.darumaMailBuybackPrices = {
    "recoreId": 26863
   },
   {
+   "id": "onepiece-OP-17世界最強の戦士",
+   "category": "onepiece",
+   "categoryLabel": "ワンピースカード",
+   "name": "OP-17 世界最強の戦士",
+   "code": "OP-17",
+   "price": 7000,
+   "recoreId": 23530
+  },
+  {
    "id": "onepiece-OP-15神の島の冒険",
    "category": "onepiece",
    "categoryLabel": "ワンピースカード",
@@ -90,15 +99,6 @@ window.darumaMailBuybackPrices = {
    "code": "OP-16",
    "price": 6500,
    "recoreId": 298
-  },
-  {
-   "id": "onepiece-OP-17世界最強の戦士",
-   "category": "onepiece",
-   "categoryLabel": "ワンピースカード",
-   "name": "OP-17 世界最強の戦士",
-   "code": "OP-17",
-   "price": 6500,
-   "recoreId": 23530
   },
   {
    "id": "onepiece-OP-18神の支配",
