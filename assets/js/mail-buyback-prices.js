@@ -1,5 +1,5 @@
 window.darumaMailBuybackPrices = {
- "updatedAt": "2026-12-29",
+ "updatedAt": "2026-12-31",
  "items": [
   {
    "id": "pokemon-30thCELEBRATION",
@@ -7,17 +7,8 @@ window.darumaMailBuybackPrices = {
    "categoryLabel": "ポケモンカード",
    "name": "30th CELEBRATION",
    "code": "M6a",
-   "price": 16000,
+   "price": 15500,
    "recoreId": 24982
-  },
-  {
-   "id": "pokemon-ニンジャスピナー",
-   "category": "pokemon",
-   "categoryLabel": "ポケモンカード",
-   "name": "ニンジャスピナー",
-   "code": "M4",
-   "price": 6500,
-   "recoreId": 330
   },
   {
    "id": "pokemon-アビスアイ",
@@ -25,7 +16,7 @@ window.darumaMailBuybackPrices = {
    "categoryLabel": "ポケモンカード",
    "name": "アビスアイ",
    "code": "M5",
-   "price": 6200,
+   "price": 6500,
    "recoreId": 354
   },
   {
@@ -45,6 +36,15 @@ window.darumaMailBuybackPrices = {
    "code": "M7",
    "price": 6200,
    "recoreId": 27755
+  },
+  {
+   "id": "pokemon-ニンジャスピナー",
+   "category": "pokemon",
+   "categoryLabel": "ポケモンカード",
+   "name": "ニンジャスピナー",
+   "code": "M4",
+   "price": 6000,
+   "recoreId": 330
   },
   {
    "id": "pokemon-ムニキスゼロ",
