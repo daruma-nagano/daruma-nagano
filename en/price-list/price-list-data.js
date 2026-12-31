@@ -14,14 +14,14 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "✨ Shrink",
-        "stock": 243,
+        "stock": 232,
         "price": 6100,
         "updateDate": "2026-12-31"
       },
       {
         "type": "BOX",
         "condition": "👍 No Shrink",
-        "stock": 82,
+        "stock": 2,
         "price": 5900,
         "updateDate": "2026-12-31"
       }
@@ -79,7 +79,7 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "👍 No Shrink",
-        "stock": 9,
+        "stock": 10,
         "price": 8500,
         "updateDate": "2026-12-31"
       }
@@ -101,14 +101,14 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "✨ Shrink",
-        "stock": 461,
+        "stock": 447,
         "price": 17100,
         "updateDate": "2026-12-31"
       },
       {
         "type": "BOX",
         "condition": "👍 No Shrink",
-        "stock": 14,
+        "stock": 4,
         "price": 16800,
         "updateDate": "2026-12-31"
       }
@@ -130,7 +130,7 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "✨ Shrink",
-        "stock": 116,
+        "stock": 117,
         "price": 8200,
         "updateDate": "2026-12-31"
       }
@@ -152,7 +152,7 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "✨ Shrink",
-        "stock": 357,
+        "stock": 347,
         "price": 6800,
         "updateDate": "2026-12-31"
       },
@@ -203,14 +203,14 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "✨ Shrink",
-        "stock": 42,
+        "stock": 44,
         "price": 7100,
         "updateDate": "2026-12-31"
       },
       {
         "type": "BOX",
         "condition": "👍 No Shrink",
-        "stock": 52,
+        "stock": 1,
         "price": 6700,
         "updateDate": "2026-12-31"
       }
@@ -239,7 +239,7 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "👍 No Shrink",
-        "stock": 172,
+        "stock": 170,
         "price": 6300,
         "updateDate": "2026-12-31"
       }
@@ -261,7 +261,7 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "✨ Shrink",
-        "stock": 14,
+        "stock": 15,
         "price": 8000,
         "updateDate": "2026-12-31"
       }
@@ -283,8 +283,8 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "✨ Shrink",
-        "stock": 1,
-        "price": 12200,
+        "stock": "ask",
+        "price": "ask",
         "updateDate": "2026-12-31"
       }
     ],
@@ -305,14 +305,14 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "✨ Shrink",
-        "stock": 63,
+        "stock": 64,
         "price": 6700,
         "updateDate": "2026-12-31"
       },
       {
         "type": "BOX",
         "condition": "👍 No Shrink",
-        "stock": 79,
+        "stock": 77,
         "price": 6400,
         "updateDate": "2026-12-31"
       }
@@ -356,7 +356,7 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "✨ Shrink",
-        "stock": 125,
+        "stock": 114,
         "price": 11100,
         "updateDate": "2026-12-31"
       },
@@ -386,7 +386,7 @@ window.DARUMA_PRICE_GROUPS = [
         "type": "BOX",
         "condition": "✨ Shrink",
         "stock": 14,
-        "price": 8600,
+        "price": 8700,
         "updateDate": "2026-12-31"
       }
     ],
@@ -407,7 +407,7 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "✨ Shrink",
-        "stock": 38,
+        "stock": 39,
         "price": 12700,
         "updateDate": "2026-12-31"
       }
@@ -429,14 +429,14 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "✨ Shrink",
-        "stock": 73,
+        "stock": 67,
         "price": 14800,
         "updateDate": "2026-12-31"
       },
       {
         "type": "BOX",
         "condition": "👍 No Shrink",
-        "stock": 3,
+        "stock": 2,
         "price": 14500,
         "updateDate": "2026-12-31"
       }
@@ -480,8 +480,8 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "✨ Shrink",
-        "stock": 36,
-        "price": 17400,
+        "stock": 37,
+        "price": 17600,
         "updateDate": "2026-12-31"
       }
     ],
@@ -502,14 +502,14 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "✨ Shrink",
-        "stock": 59,
+        "stock": 66,
         "price": 7300,
         "updateDate": "2026-12-31"
       },
       {
         "type": "BOX",
         "condition": "👍 No Shrink",
-        "stock": 69,
+        "stock": 68,
         "price": 6900,
         "updateDate": "2026-12-31"
       }
@@ -531,14 +531,14 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "✨ Shrink",
-        "stock": 53,
+        "stock": 51,
         "price": 7900,
         "updateDate": "2026-12-31"
       },
       {
         "type": "BOX",
         "condition": "👍 No Shrink",
-        "stock": 25,
+        "stock": 24,
         "price": 7500,
         "updateDate": "2026-12-31"
       }
@@ -669,7 +669,7 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "👍 No Shrink",
-        "stock": 16,
+        "stock": 13,
         "price": 20400,
         "updateDate": "2026-12-31"
       }
@@ -698,7 +698,7 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "👍 No Shrink",
-        "stock": 11,
+        "stock": 9,
         "price": 17000,
         "updateDate": "2026-12-31"
       }
@@ -764,14 +764,14 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "✨ Shrink",
-        "stock": 50,
+        "stock": 25,
         "price": 10700,
         "updateDate": "2026-12-31"
       },
       {
         "type": "BOX",
         "condition": "👍 No Shrink",
-        "stock": 38,
+        "stock": 29,
         "price": 9900,
         "updateDate": "2026-12-31"
       }
@@ -815,8 +815,8 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "✨ Shrink",
-        "stock": 2,
-        "price": 17300,
+        "stock": "ask",
+        "price": "ask",
         "updateDate": "2026-12-31"
       },
       {
@@ -866,14 +866,14 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "✨ Shrink",
-        "stock": 11,
+        "stock": 12,
         "price": 25700,
         "updateDate": "2026-12-31"
       },
       {
         "type": "BOX",
         "condition": "👍 No Shrink",
-        "stock": 3,
+        "stock": 2,
         "price": 24400,
         "updateDate": "2026-12-31"
       }
@@ -895,7 +895,7 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "✨ Shrink",
-        "stock": 2,
+        "stock": 3,
         "price": 15600,
         "updateDate": "2026-12-31"
       },
@@ -968,14 +968,14 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "✨ Shrink",
-        "stock": 30,
+        "stock": 31,
         "price": 11200,
         "updateDate": "2026-12-31"
       },
       {
         "type": "BOX",
         "condition": "👍 No Shrink",
-        "stock": 65,
+        "stock": 62,
         "price": 9700,
         "updateDate": "2026-12-31"
       }
@@ -1026,7 +1026,7 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "👍 No Shrink",
-        "stock": 35,
+        "stock": 34,
         "price": 9900,
         "updateDate": "2026-12-31"
       }
@@ -1077,8 +1077,8 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "👍 No Shrink",
-        "stock": 2,
-        "price": 11500,
+        "stock": "ask",
+        "price": "ask",
         "updateDate": "2026-12-31"
       }
     ],
@@ -1172,14 +1172,14 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "✨ Shrink",
-        "stock": "ask",
-        "price": "ask",
-        "updateDate": "2026-12-30"
+        "stock": 1,
+        "price": 10700,
+        "updateDate": "2026-12-31"
       },
       {
         "type": "BOX",
         "condition": "👍 No Shrink",
-        "stock": 158,
+        "stock": 156,
         "price": 8600,
         "updateDate": "2026-12-31"
       }
@@ -1208,7 +1208,7 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "👍 No Shrink",
-        "stock": 21,
+        "stock": 20,
         "price": 11500,
         "updateDate": "2026-12-31"
       }
@@ -1230,7 +1230,7 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "✨ Shrink",
-        "stock": 61,
+        "stock": 30,
         "price": 16000,
         "updateDate": "2026-12-31"
       },
@@ -1268,6 +1268,35 @@ window.DARUMA_PRICE_GROUPS = [
   },
   {
     "category": "Pokémon",
+    "item": "Future Flash",
+    "image": "https://storage.googleapis.com/shinsoku-tcg-public/items/IAP2300026784/20260809/1786229088494-1ef4f17fe8eedd4c.png",
+    "variants": [
+      {
+        "type": "CASE",
+        "condition": "✨ Shrink",
+        "stock": "",
+        "price": "ask",
+        "updateDate": ""
+      },
+      {
+        "type": "BOX",
+        "condition": "✨ Shrink",
+        "stock": 1,
+        "price": 10800,
+        "updateDate": "2026-12-31"
+      },
+      {
+        "type": "BOX",
+        "condition": "👍 No Shrink",
+        "stock": 61,
+        "price": 9100,
+        "updateDate": "2026-12-31"
+      }
+    ],
+    "releaseDate": "2023-10-27"
+  },
+  {
+    "category": "Pokémon",
     "item": "Ancient Roar",
     "image": "https://storage.googleapis.com/shinsoku-tcg-public/items/IAP2300026785/20260809/1786229088243-8ca07034d1019087.png",
     "variants": [
@@ -1288,37 +1317,8 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "👍 No Shrink",
-        "stock": 33,
+        "stock": 30,
         "price": 9500,
-        "updateDate": "2026-12-31"
-      }
-    ],
-    "releaseDate": "2023-10-27"
-  },
-  {
-    "category": "Pokémon",
-    "item": "Future Flash",
-    "image": "https://storage.googleapis.com/shinsoku-tcg-public/items/IAP2300026784/20260809/1786229088494-1ef4f17fe8eedd4c.png",
-    "variants": [
-      {
-        "type": "CASE",
-        "condition": "✨ Shrink",
-        "stock": "",
-        "price": "ask",
-        "updateDate": ""
-      },
-      {
-        "type": "BOX",
-        "condition": "✨ Shrink",
-        "stock": "ask",
-        "price": "ask",
-        "updateDate": "2026-12-30"
-      },
-      {
-        "type": "BOX",
-        "condition": "👍 No Shrink",
-        "stock": 68,
-        "price": 9100,
         "updateDate": "2026-12-31"
       }
     ],
@@ -1368,7 +1368,7 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "👍 No Shrink",
-        "stock": 13,
+        "stock": 12,
         "price": 14400,
         "updateDate": "2026-12-31"
       }
@@ -1412,15 +1412,15 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "✨ Shrink",
-        "stock": 34,
+        "stock": 31,
         "price": 17200,
         "updateDate": "2026-12-31"
       },
       {
         "type": "BOX",
         "condition": "👍 No Shrink",
-        "stock": 1,
-        "price": 16600,
+        "stock": "ask",
+        "price": "ask",
         "updateDate": "2026-12-31"
       }
     ],
@@ -1448,7 +1448,7 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "👍 No Shrink",
-        "stock": 79,
+        "stock": 74,
         "price": 43500,
         "updateDate": "2026-12-31"
       }
@@ -1492,7 +1492,7 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "✨ Shrink",
-        "stock": 5,
+        "stock": 4,
         "price": 10900,
         "updateDate": "2026-12-31"
       },
@@ -1521,14 +1521,14 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "✨ Shrink",
-        "stock": "ask",
-        "price": "ask",
-        "updateDate": "2026-12-30"
+        "stock": 5,
+        "price": 11300,
+        "updateDate": "2026-12-31"
       },
       {
         "type": "BOX",
         "condition": "👍 No Shrink",
-        "stock": 22,
+        "stock": 18,
         "price": 9700,
         "updateDate": "2026-12-31"
       }
@@ -1550,14 +1550,14 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "✨ Shrink",
-        "stock": 5,
-        "price": 17700,
+        "stock": "ask",
+        "price": "ask",
         "updateDate": "2026-12-31"
       },
       {
         "type": "BOX",
         "condition": "👍 No Shrink",
-        "stock": 42,
+        "stock": 41,
         "price": 16200,
         "updateDate": "2026-12-31"
       }
@@ -1608,7 +1608,7 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "👍 No Shrink",
-        "stock": 99,
+        "stock": 91,
         "price": 9200,
         "updateDate": "2026-12-31"
       }
@@ -1630,14 +1630,14 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "✨ Shrink",
-        "stock": 53,
+        "stock": 24,
         "price": 15600,
         "updateDate": "2026-12-31"
       },
       {
         "type": "BOX",
         "condition": "👍 No Shrink",
-        "stock": 20,
+        "stock": 21,
         "price": 14800,
         "updateDate": "2026-12-31"
       }
@@ -1739,7 +1739,7 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "✨ Shrink",
-        "stock": 10,
+        "stock": 5,
         "price": 11700,
         "updateDate": "2026-12-31"
       },
@@ -1986,7 +1986,7 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "✨ Shrink",
-        "stock": 3,
+        "stock": 4,
         "price": 23700,
         "updateDate": "2026-12-31"
       },
@@ -2095,9 +2095,9 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "✨ Shrink",
-        "stock": "ask",
-        "price": "ask",
-        "updateDate": "2026-12-29"
+        "stock": 1,
+        "price": 55200,
+        "updateDate": "2026-12-31"
       },
       {
         "type": "BOX",
@@ -2247,9 +2247,9 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "👍 No Shrink",
-        "stock": "ask",
-        "price": "ask",
-        "updateDate": "2026-12-29"
+        "stock": 1,
+        "price": 18000,
+        "updateDate": "2026-12-31"
       }
     ],
     "releaseDate": "2021-04-23"
@@ -2385,7 +2385,7 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "✨ Shrink",
-        "stock": 12,
+        "stock": 13,
         "price": 53200,
         "updateDate": "2026-12-31"
       },
@@ -2762,8 +2762,8 @@ window.DARUMA_PRICE_GROUPS = [
       {
         "type": "BOX",
         "condition": "✨ Shrink",
-        "stock": 1,
-        "price": 127700,
+        "stock": "ask",
+        "price": "ask",
         "updateDate": "2026-12-31"
       },
       {
